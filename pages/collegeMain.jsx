@@ -47,7 +47,7 @@ export default function collegeMain() {
 
     if (selectedData.length != 0) {
         return (
-            <Link target="_blank" href="/collegeSelected">
+            <Link legacyBehavior target="_blank" href="/collegeSelected">
               <CollegeSelected selectedData = {selectedData} collegeSelected = {collegeSelected}></CollegeSelected>
             </Link>
         )
