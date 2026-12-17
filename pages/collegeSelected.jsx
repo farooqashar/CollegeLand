@@ -36,8 +36,10 @@ export default function CollegeSelected(props) {
 
           <CardActions style={{justifyContent: 'center'}}>
 
-            <Link href="/">
+            <Link legacyBehavior href="/">
+
               <Button color = "primary">Back to Home</Button>
+
             </Link>
 
           </CardActions>
@@ -52,9 +54,7 @@ export default function CollegeSelected(props) {
                   <center><b>Country:</b> {props.selectedData.country} [{props.selectedData.alpha_two_code}]</center>   
                     
                    <center>
-                      <Link href={props.selectedData.web_pages[0]}>
-                        <Button color = "primary"><b>Go to {props.selectedData.name}'s Website</b></Button>
-                      </Link>     
+                      <Button href={props.selectedData.web_pages[0]} color = "primary"><b>Go to {props.selectedData.name}'s Website</b></Button>     
                     </center> 
 
               </Typography>

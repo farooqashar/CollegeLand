@@ -85,8 +85,10 @@ export default function collegeMain() {
 
           <CardActions style={{justifyContent: 'center'}}>
 
-            <Link href="/">
+            <Link legacyBehavior href="/">
+
               <Button color = "primary">Back to Home</Button>
+
             </Link>
 
             <Button onClick = {() => onclick(data[Math.floor(Math.random() * data.length) + 1])} color = "primary">I am Feeling Lucky!</Button>
