@@ -12,7 +12,7 @@ import styles from './app.module.css';
 
 export default function CollegeSelected(props) {
     
-    {(props.selectedData ? props.selectedData : {country:"null",alpha_two_code:"US",web_pages:["google.com"]})}
+    const selectedData = props.selectedData;
 
     return (
         <div>
@@ -46,15 +46,16 @@ export default function CollegeSelected(props) {
 
       </Card>
 
+            {selectedData && (
             <Card variant="outlined">
               <CardContent>
 
               <Typography className = {styles.facts} variant="h5" component="h2" color="primary" gutterBottom>
                 
-                  <center><b>Country:</b> {props.selectedData.country} [{props.selectedData.alpha_two_code}]</center>   
+                  <center><b>Country:</b> {selectedData.country} [{selectedData.alpha_two_code}]</center>   
                     
                    <center>
-                      <Button href={props.selectedData.web_pages[0]} color = "primary"><b>Go to {props.selectedData.name}'s Website</b></Button>     
+                      <Button href={selectedData.web_pages[0]} color = "primary"><b>Go to {selectedData.name}'s Website</b></Button>     
                     </center> 
 
               </Typography>
@@ -63,6 +64,7 @@ export default function CollegeSelected(props) {
               </CardContent>
 
             </Card>
+            )}
 
         </div>
       )
