@@ -47,7 +47,7 @@ export default function collegeMain() {
 
     if (selectedData.length != 0) {
         return (
-            <Link target="_blank" href="/collegeSelected">
+            <Link legacyBehavior target="_blank" href="/collegeSelected">
               <CollegeSelected selectedData = {selectedData} collegeSelected = {collegeSelected}></CollegeSelected>
             </Link>
         )
@@ -85,8 +85,10 @@ export default function collegeMain() {
 
           <CardActions style={{justifyContent: 'center'}}>
 
-            <Link href="/">
+            <Link legacyBehavior href="/">
+
               <Button color = "primary">Back to Home</Button>
+
             </Link>
 
             <Button onClick = {() => onclick(data[Math.floor(Math.random() * data.length) + 1])} color = "primary">I am Feeling Lucky!</Button>

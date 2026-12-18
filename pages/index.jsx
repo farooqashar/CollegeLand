@@ -60,8 +60,10 @@ export default function App() {
 
         <CardActions style={{justifyContent: 'center'}}>
 
-          <Link href={{ pathname: '/collegeMain'}}>
+          <Link legacyBehavior href={{ pathname: '/collegeMain'}}>
+
             <Button variant="contained" color="primary">College Land</Button>
+
           </Link>
 
       </CardActions>
